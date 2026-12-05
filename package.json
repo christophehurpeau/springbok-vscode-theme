@@ -28,7 +28,7 @@
     "@types/react-dom": "18.0.6",
     "@vscode/vsce": "4.0.0",
     "color-convert": "2.0.1",
-    "ovsx": "1.2.0",
+    "ovsx": "1.4.0",
     "playwright": "^1.63.0",
     "typescript": "5.9.3"
   },
