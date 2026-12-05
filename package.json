@@ -21,7 +21,7 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@pob/root": "27.15.0",
+    "@pob/root": "28.10.0",
     "@types/color-convert": "2.0.4",
     "@types/node": "22.13.5",
     "@types/react": "18.0.17",
