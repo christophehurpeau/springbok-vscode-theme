@@ -61,8 +61,14 @@
     "color": "#B55A26",
     "theme": "dark"
   },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^12.0.0",
+      "onFail": "ignore"
+    }
+  },
   "engines": {
     "vscode": "^1.47.0"
-  },
-  "packageManager": "pnpm@12.10.1"
+  }
 }
