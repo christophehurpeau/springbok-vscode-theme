@@ -2,6 +2,6 @@ allowBuilds:
   '@vscode/vsce-sign': true
   keytar: false
 minimumReleaseAgeExclude:
-  - '@pob/root@28.10.0'
-  - '@pob/version@8.7.0'
-  - pob-dependencies@28.10.0
+  - '@pob/root@28.10.0 || 29.0.0'
+  - '@pob/version@8.7.0 || 9.0.0'
+  - pob-dependencies@28.10.0 || 29.0.0

@@ -167,8 +167,8 @@ importers:
   .:
     devDependencies:
       '@pob/root':
-        specifier: 28.10.0
-        version: 28.10.0
+        specifier: 29.0.0
+        version: 29.0.0
       '@types/color-convert':
         specifier: 2.0.4
         version: 2.0.4
@@ -866,13 +866,13 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@pob/root@28.10.0':
-    resolution: {integrity: sha512-mNzggfu8cexBZP96pIuO1XM3+oBB1xBmc7g0/jTeWi+9n7ys+6vWLJPlRNyBMCkpVrF/op1VIQ2/nFki3/Iwvg==}
+  '@pob/root@29.0.0':
+    resolution: {integrity: sha512-PPgSGJrE4ltw/xXDHazm3/zgAA951ozNzJ+uTJbMLxlTDuDsdSSg2UTCXrXGqVEXo9W6mDbXwjOm/zNZDo6U5A==}
     engines: {node: ^22.23.4 || ^24.22.1 || >=26.13.0}
     hasBin: true
 
-  '@pob/version@8.7.0':
-    resolution: {integrity: sha512-R04yw3p/83LtSu7RHGXbsP0qK/I+CzgTXcqoJXJSbp1DrCM/SYZkQ0GDcH1AsP9fuH/cdcmMVaTkcJbMuuD/pw==}
+  '@pob/version@9.0.0':
+    resolution: {integrity: sha512-YHTIY6LemuHSHjULnl9VCQiG9Ub7PW5agU8I9aeTxBM0bD8H9lT33tpYIsnY+qUNuy7nvnmQ1EP2DdVjfPDALA==}
     engines: {node: ^24.22.1 || >=26.13.0}
     hasBin: true
 
@@ -1429,8 +1429,8 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
-  pob-dependencies@28.10.0:
-    resolution: {integrity: sha512-wlchax+r8ZY09FXe3b3VIGueVtmDk8XNe2sRMbi59zF/KRIptYD5ip4qlKw6CAI6HgNUVyiORR1Ac8TlN+pLvw==}
+  pob-dependencies@29.0.0:
+    resolution: {integrity: sha512-2KsekoN4sm+l6wYBWYFovaHFsfE2EAQ4p8KwvnS5vj2F0dt1juzWS3oAVJuBsUd6uCNewe15MQbt8IHaRSi0tQ==}
     engines: {node: ^22.23.4 || ^24.22.1 || >=26.13.0}
 
   powershell-utils@0.2.1:
@@ -2102,12 +2102,12 @@ snapshots:
   '@oxlint/binding-win32-x64-msvc@1.96.0':
     optional: true
 
-  '@pob/root@28.10.0':
+  '@pob/root@29.0.0':
     dependencies:
       '@commitlint/format': 21.3.0
       '@commitlint/lint': 21.3.0
       '@commitlint/types': 21.3.0
-      '@pob/version': 8.7.0
+      '@pob/version': 9.0.0
       conventional-changelog-conventionalcommits: 10.4.1
       conventional-changelog-writer: 9.3.0
       conventional-commits-parser: 7.1.4
@@ -2117,14 +2117,14 @@ snapshots:
       oxlint: 1.96.0(oxlint-tsgolint@7.0.2009)
       oxlint-tsgolint: 7.0.2009
       picomatch: 4.0.7
-      pob-dependencies: 28.10.0
+      pob-dependencies: 29.0.0
       semver: 7.8.6
     transitivePeerDependencies:
       - '@astrojs/compiler-rs'
       - svelte
       - vite-plus
 
-  '@pob/version@8.7.0':
+  '@pob/version@9.0.0':
     dependencies:
       commander: 15.1.0
       conventional-changelog-conventionalcommits: 10.4.1
@@ -2702,7 +2702,7 @@ snapshots:
     dependencies:
       playwright-core: 1.63.0
 
-  pob-dependencies@28.10.0: {}
+  pob-dependencies@29.0.0: {}
 
   powershell-utils@0.2.1: {}
 
