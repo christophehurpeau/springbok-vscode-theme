@@ -1,1 +1,1 @@
-this file generated using `scripts/generate-theme.js`
+this file generated using `src/generate-theme.ts`

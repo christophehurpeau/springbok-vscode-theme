@@ -30,14 +30,14 @@ the shell background:
 ## Development
 
 ```sh
-yarn generate      # rewrite themes/ from scripts/theme/
-yarn screenshots   # rewrite previews/ from themes/
+pnpm run build         # rewrite themes/ from src/theme/
+pnpm run screenshots   # rewrite previews/ from themes/
 ```
 
-`yarn screenshots` drives a real VS Code workbench (`code serve-web` plus
+`pnpm run screenshots` drives a real VS Code workbench (`code serve-web` plus
 playwright), so the shots include semantic tokens, the workbench chrome and the
 terminal palette. It needs the `code` CLI on the PATH and, once,
-`npx playwright install chromium`.
+`pnpm exec playwright install chromium`.
 
 Shots are the cartesian product of themes, uis, layouts and files, and are
 written to `previews/<theme>-<ui>-<layout>-<file>.png`:
