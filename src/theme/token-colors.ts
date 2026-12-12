@@ -1,4 +1,4 @@
-import type { Colors } from './colors.ts';
+import type { Colors } from "./colors.ts";
 
 /**
  * `bold` / `italic` / `underline` merge with whatever the TextMate rule already
@@ -33,9 +33,9 @@ export const createSemanticTokenColors = (
 ): Record<string, SemanticTokenStyle> => ({
   // -- Values --
   enumMember: {
-    fontStyle: 'bold italic',
+    fontStyle: "bold italic",
   },
-  'variable.constant': {
+  "variable.constant": {
     bold: true,
   },
 
@@ -52,26 +52,26 @@ export const createSemanticTokenColors = (
     foreground: colors.classes.name,
     bold: true,
   },
-  'class.defaultLibrary': {
+  "class.defaultLibrary": {
     foreground: colors.classes.name,
-    fontStyle: 'bold',
+    fontStyle: "bold",
   },
   function: {
     foreground: colors.functions.name,
   },
-  'function.defaultLibrary': {
+  "function.defaultLibrary": {
     foreground: colors.functions.defaultLibrary,
-    fontStyle: 'bold',
+    fontStyle: "bold",
   },
 
   // -- Variables --
-  'variable.defaultLibrary': {
+  "variable.defaultLibrary": {
     foreground: colors.variables.defaultLibrary,
   },
   parameter: {
     italic: true,
   },
-  '*.static': {
+  "*.static": {
     bold: true,
   },
 });
@@ -83,71 +83,71 @@ export const createTokenColors = (colors: Colors): TokenColorRule[] => [
   // -- Values --
   {
     scope: [
-      'constant.numeric',
-      'constant.numeric keyword.other.unit',
-      'constant.other.timestamp',
+      "constant.numeric",
+      "constant.numeric keyword.other.unit",
+      "constant.other.timestamp",
     ],
     settings: {
       foreground: colors.values.number,
     },
   },
   {
-    scope: 'string',
+    scope: "string",
     settings: {
       foreground: colors.values.string,
     },
   },
   {
-    name: 'Escape',
-    scope: 'constant.character.escape',
+    name: "Escape",
+    scope: "constant.character.escape",
     settings: {
       foreground: colors.values.escape,
     },
   },
   {
-    name: 'String interpolation',
-    scope: ['punctuation.definition.template-expression'],
+    name: "String interpolation",
+    scope: ["punctuation.definition.template-expression"],
     settings: {
       foreground: colors.values.stringInterpolation,
     },
   },
   {
-    scope: 'meta.template.expression',
+    scope: "meta.template.expression",
     settings: {
       foreground: colors.embeddedExpression,
     },
   },
   {
-    scope: 'string.regexp',
+    scope: "string.regexp",
     settings: {
       foreground: colors.values.regexp,
     },
   },
   {
-    name: 'Regex Character Class + Escape',
-    scope: 'constant.character.escape.backslash.regexp',
+    name: "Regex Character Class + Escape",
+    scope: "constant.character.escape.backslash.regexp",
     settings: {
       foreground: colors.values.regexpEscape,
     },
   },
   {
-    name: 'Regex Group/Set',
+    name: "Regex Group/Set",
     scope: [
-      'punctuation.definition.group.regexp',
-      'punctuation.definition.character-class.regexp',
+      "punctuation.definition.group.regexp",
+      "punctuation.definition.character-class.regexp",
     ],
     settings: {
       foreground: colors.values.regexpGroup,
     },
   },
   {
-    scope: ['constant.language'],
+    scope: ["constant.language"],
     settings: {
       foreground: colors.language.constants,
     },
   },
   {
-    scope: ['constant.other.color'],
+    scope: ["constant.other.color"],
     settings: {
       foreground: colors.colorLiteral,
     },
@@ -155,63 +155,63 @@ export const createTokenColors = (colors: Colors): TokenColorRule[] => [
 
   // -- Comments --
   {
-    name: 'Comment',
-    scope: ['comment', 'comment.block'],
+    name: "Comment",
+    scope: ["comment", "comment.block"],
     settings: {
       foreground: colors.comments.default,
     },
   },
   {
-    name: 'Comment Documentation',
-    scope: ['comment.block.documentation'],
+    name: "Comment Documentation",
+    scope: ["comment.block.documentation"],
     settings: {
       foreground: colors.comments.doc,
     },
   },
   {
-    name: 'JsDoc',
+    name: "JsDoc",
     scope: [
-      'storage.type.class.jsdoc',
-      'punctuation.definition.block.tag.jsdoc',
+      "storage.type.class.jsdoc",
+      "punctuation.definition.block.tag.jsdoc",
     ],
     settings: {
       foreground: colors.comments.doc,
-      fontStyle: 'bold underline',
+      fontStyle: "bold underline",
     },
   },
   {
-    name: 'JsDoc Parameter name',
-    scope: 'variable.other.jsdoc',
+    name: "JsDoc Parameter name",
+    scope: "variable.other.jsdoc",
     settings: {
       foreground: colors.comments.jsdocParameterName,
-      fontStyle: 'italic',
+      fontStyle: "italic",
     },
   },
 
   // -- Keywords, storage, punctuation --
   {
-    scope: ['storage.type', 'storage.modifier'],
+    scope: ["storage.type", "storage.modifier"],
     settings: {
       foreground: colors.keywords.default,
-      fontStyle: 'bold',
+      fontStyle: "bold",
     },
   },
   {
-    scope: ['storage.modifier'],
+    scope: ["storage.modifier"],
     settings: {
-      fontStyle: 'bold italic',
+      fontStyle: "bold italic",
     },
   },
   {
     scope: [
-      'keyword',
-      'keyword.operator',
-      'keyword.operator.new',
-      'keyword.operator.expression',
-      'keyword.operator.cast',
-      'keyword.operator.sizeof',
-      'keyword.operator.logical.python',
-      'keyword.control',
+      "keyword",
+      "keyword.operator",
+      "keyword.operator.new",
+      "keyword.operator.expression",
+      "keyword.operator.cast",
+      "keyword.operator.sizeof",
+      "keyword.operator.logical.python",
+      "keyword.control",
     ],
     settings: {
       foreground: colors.keywords.default,
@@ -220,84 +220,84 @@ export const createTokenColors = (colors: Colors): TokenColorRule[] => [
 
   // -- Entities --
   {
-    name: 'Attributes',
-    scope: ['entity.other.attribute-name'],
+    name: "Attributes",
+    scope: ["entity.other.attribute-name"],
     settings: {
       foreground: colors.attributeName,
     },
   },
   {
-    name: 'Keys',
-    scope: ['meta.object-literal.key'],
+    name: "Keys",
+    scope: ["meta.object-literal.key"],
     settings: {
       foreground: colors.propertyName,
     },
   },
   {
-    scope: ['entity.name.function.preprocessor'],
+    scope: ["entity.name.function.preprocessor"],
     settings: {
       foreground: colors.functions.preprocessor,
-      fontStyle: 'bold',
+      fontStyle: "bold",
     },
   },
   {
-    scope: ['entity.name.type.class'],
+    scope: ["entity.name.type.class"],
     settings: {
       foreground: colors.classes.declaration,
-      fontStyle: 'bold',
+      fontStyle: "bold",
     },
   },
   {
-    scope: ['entity.name.function'],
+    scope: ["entity.name.function"],
     settings: {
       foreground: colors.functions.name,
-      fontStyle: 'bold',
+      fontStyle: "bold",
     },
   },
 
   // -- Variables --
   {
-    name: 'Language',
-    scope: ['variable.language'],
+    name: "Language",
+    scope: ["variable.language"],
     settings: {
       foreground: colors.variables.language,
-      fontStyle: 'bold',
+      fontStyle: "bold",
     },
   },
   {
-    name: 'Parameter',
-    scope: ['variable.parameter'],
+    name: "Parameter",
+    scope: ["variable.parameter"],
     settings: {
       foreground: colors.foreground,
-      fontStyle: 'italic',
+      fontStyle: "italic",
     },
   },
   {
-    scope: ['variable.other.enummember'],
+    scope: ["variable.other.enummember"],
     settings: {
       foreground: colors.types.property,
-      fontStyle: 'bold italic',
+      fontStyle: "bold italic",
     },
   },
   {
-    name: 'Variable',
+    name: "Variable",
     scope: [
-      'entity.name.variable',
-      'meta.definition.variable',
-      'variable.object.property',
+      "entity.name.variable",
+      "meta.definition.variable",
+      "variable.object.property",
     ],
     settings: {
       foreground: colors.foreground,
     },
   },
   {
-    scope: ['meta.import variable.other.readwrite'],
+    scope: ["meta.import variable.other.readwrite"],
     settings: {
       foreground: colors.imports.name,
     },
   },
   {
-    scope: ['meta.import variable.other.readwrite.alias'],
+    scope: ["meta.import variable.other.readwrite.alias"],
     settings: {
       foreground: colors.imports.alias,
     },
@@ -305,53 +305,53 @@ export const createTokenColors = (colors: Colors): TokenColorRule[] => [
 
   // -- Types --
   {
-    scope: ['entity.name.type'],
+    scope: ["entity.name.type"],
     settings: {
       foreground: colors.types.default,
     },
   },
   {
-    scope: ['meta.definition.property'],
+    scope: ["meta.definition.property"],
     settings: {
       foreground: colors.types.property,
     },
   },
   {
     scope: [
-      'support.type.builtin',
-      'support.type.primitive',
-      'storage.type.built-in',
+      "support.type.builtin",
+      "support.type.primitive",
+      "storage.type.built-in",
     ],
     settings: {
       foreground: colors.types.primitives,
-      fontStyle: 'bold',
+      fontStyle: "bold",
     },
   },
 
   // -- Tags, HTML and React --
   {
-    scope: ['punctuation.definition.tag', 'entity.name.tag'],
+    scope: ["punctuation.definition.tag", "entity.name.tag"],
     settings: {
       foreground: colors.tag,
     },
   },
   {
-    scope: 'support.class.component',
+    scope: "support.class.component",
     settings: {
-      fontStyle: 'bold',
+      fontStyle: "bold",
     },
   },
   {
-    scope: ['meta.tag.attributes punctuation.section.embedded'],
+    scope: ["meta.tag.attributes punctuation.section.embedded"],
     settings: {
       foreground: colors.embeddedExpression,
     },
   },
   {
-    name: 'String interpolation',
+    name: "String interpolation",
     scope: [
-      'meta.jsx.children punctuation.section.embedded',
-      'meta.tag.attributes meta.jsx.children punctuation.section.embedded',
+      "meta.jsx.children punctuation.section.embedded",
+      "meta.tag.attributes meta.jsx.children punctuation.section.embedded",
     ],
     settings: {
       foreground: colors.values.stringInterpolation,
@@ -360,7 +360,7 @@ export const createTokenColors = (colors: Colors): TokenColorRule[] => [
 
   // -- Json/Yaml/Css --
   {
-    scope: ['support.type.property-name'],
+    scope: ["support.type.property-name"],
     settings: {
       foreground: colors.propertyName,
     },
@@ -368,13 +368,13 @@ export const createTokenColors = (colors: Colors): TokenColorRule[] => [
 
   // -- dotenv --
   {
-    scope: ['variable.other.env'],
+    scope: ["variable.other.env"],
     settings: {
       foreground: colors.dotenv.property,
     },
   },
   {
-    scope: ['source.env'],
+    scope: ["source.env"],
     settings: {
       foreground: colors.dotenv.value,
     },
@@ -382,66 +382,66 @@ export const createTokenColors = (colors: Colors): TokenColorRule[] => [
 
   // -- Markdown --
   {
-    scope: ['markup.heading'],
+    scope: ["markup.heading"],
     settings: {
       foreground: colors.markdown.heading,
-      fontStyle: 'bold',
+      fontStyle: "bold",
     },
   },
   {
-    scope: ['markup.underline'],
+    scope: ["markup.underline"],
     settings: {
-      fontStyle: 'underline',
+      fontStyle: "underline",
     },
   },
   {
-    scope: ['markup.bold'],
+    scope: ["markup.bold"],
     settings: {
-      fontStyle: 'bold',
+      fontStyle: "bold",
     },
   },
   {
-    scope: ['markup.italic'],
+    scope: ["markup.italic"],
     settings: {
-      fontStyle: 'italic',
+      fontStyle: "italic",
     },
   },
   {
-    scope: ['markup.underline.link'],
+    scope: ["markup.underline.link"],
     settings: {
       foreground: colors.links.default,
     },
   },
   {
-    scope: ['markup.quote'],
+    scope: ["markup.quote"],
     settings: {
       foreground: colors.markdown.quote,
     },
   },
   {
-    scope: ['markup.list punctuation.definition.list.begin'],
+    scope: ["markup.list punctuation.definition.list.begin"],
     settings: {
       foreground: colors.markdown.listPunctuation,
-      fontStyle: 'bold',
+      fontStyle: "bold",
     },
   },
 
   // -- Css --
   {
-    scope: ['source.css entity.other.attribute-name.id'],
+    scope: ["source.css entity.other.attribute-name.id"],
     settings: {
-      fontStyle: 'bold',
+      fontStyle: "bold",
     },
   },
   {
-    scope: ['source.css entity.name.tag'],
+    scope: ["source.css entity.name.tag"],
     settings: {
       foreground: colors.css.property,
-      fontStyle: 'bold',
+      fontStyle: "bold",
     },
   },
   {
-    scope: ['source.css support.function'],
+    scope: ["source.css support.function"],
     settings: {
       foreground: colors.functions.call,
     },

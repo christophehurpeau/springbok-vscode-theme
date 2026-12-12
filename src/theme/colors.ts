@@ -1,17 +1,17 @@
-import type { Palette, ThemeType } from './palette.ts';
+import type { Palette, ThemeType } from "./palette.ts";
 
 /**
  * The semantic layer: every palette value gets a role here, and the token maps
  * in `workbench.ts` / `token-colors.ts` only ever reference roles.
  */
 export const createColors = (palette: Palette, type: ThemeType) => {
-  const isDark = type === 'dark';
+  const isDark = type === "dark";
 
   const language1Color = palette.red;
   const language2Color = palette.magenta;
   const type1Color = palette.sky;
 
-  const transparent = '#00000000';
+  const transparent = "#00000000";
 
   // surface behind inline `code` and fenced blocks in workbench markdown
   const preformatBackground = isDark
@@ -22,8 +22,8 @@ export const createColors = (palette: Palette, type: ThemeType) => {
   // does, so it needs more alpha to read as a selection at all.
   const selectionBase = isDark ? palette.springbok.light : palette.soil.light;
   const selectionAlpha = isDark
-    ? { active: '64', inactive: '32', hover: '96' }
-    : { active: 'cc', inactive: '66', hover: 'e6' };
+    ? { active: "64", inactive: "32", hover: "96" }
+    : { active: "cc", inactive: "66", hover: "e6" };
 
   const baseColors = {
     focus: palette.springbok.dark,
@@ -37,7 +37,7 @@ export const createColors = (palette: Palette, type: ThemeType) => {
 
   // One hover for rows, tabs and icon buttons. Translucent because buttons also
   // sit on the frame, where an opaque step tuned for the side bar disappears.
-  const hoverBackground = palette.soil.dark + (isDark ? '40' : '24');
+  const hoverBackground = palette.soil.dark + (isDark ? "40" : "24");
 
   return {
     ...baseColors,
@@ -95,7 +95,7 @@ export const createColors = (palette: Palette, type: ThemeType) => {
       foreground: isDark ? palette.dim.xlight : palette.black.dark,
       // between two split editors, which share a background
       border: isDark ? palette.dark.darker : palette.white.light,
-      lineHighlightBackground: isDark ? '#1d1d1d' : '#f0f0f0',
+      lineHighlightBackground: isDark ? "#1d1d1d" : "#f0f0f0",
       // alpha is appended at each use site, so this is a base, not a fill
       wordHighlightBase: isDark ? palette.springbok.light : palette.soil.xlight,
       blameForeground: isDark ? palette.soil.dark : palette.dim.light,
@@ -124,24 +124,24 @@ export const createColors = (palette: Palette, type: ThemeType) => {
 
     diffEditor: {
       insertedTextBackground: isDark
-        ? palette.green.light + '20'
-        : palette.green.darkerBright + '20',
+        ? `${palette.green.light}20`
+        : `${palette.green.darkerBright}20`,
       removedTextBackground: isDark
-        ? palette.red.light + '20'
-        : palette.red.darkerBright + '20',
+        ? `${palette.red.light}20`
+        : `${palette.red.darkerBright}20`,
     },
 
     peekView: {
       border: isDark ? palette.springbok.darker : palette.springbok.light,
-      titleBackground: isDark ? '#531412' : palette.soil.light,
+      titleBackground: isDark ? "#531412" : palette.soil.light,
       titleLabelForeground: isDark
         ? palette.white.xlight
         : palette.black.darkest,
       // same as the editor, a step darker
-      editorBackground: isDark ? '#030303' : '#F3F3F3',
-      editorMatchHighlightBackground: isDark ? '#14221e' : palette.soil.light,
-      resultBackground: isDark ? '#0F0F0F' : palette.white.xlight,
-      resultMatchHighlightBackground: isDark ? '#1e332d' : '#1e332d31',
+      editorBackground: isDark ? "#030303" : "#F3F3F3",
+      editorMatchHighlightBackground: isDark ? "#14221e" : palette.soil.light,
+      resultBackground: isDark ? "#0F0F0F" : palette.white.xlight,
+      resultMatchHighlightBackground: isDark ? "#1e332d" : "#1e332d31",
       resultSelectionBackground: isDark
         ? palette.springbok.darker
         : palette.soil.xlight,
@@ -149,23 +149,23 @@ export const createColors = (palette: Palette, type: ThemeType) => {
 
     merge: {
       currentHeaderBackground: isDark
-        ? palette.cyan.dark + '90'
-        : palette.cyan.xlight + '90',
+        ? `${palette.cyan.dark}90`
+        : `${palette.cyan.xlight}90`,
       currentContentBackground: isDark
-        ? palette.cyan.dark + '60'
-        : palette.cyan.xlight + '60',
+        ? `${palette.cyan.dark}60`
+        : `${palette.cyan.xlight}60`,
       incomingHeaderBackground: isDark
-        ? palette.blue.darker + '90'
-        : palette.blue.xlight + '90',
+        ? `${palette.blue.darker}90`
+        : `${palette.blue.xlight}90`,
       incomingContentBackground: isDark
-        ? palette.blue.darker + '60'
-        : palette.blue.xlight + '60',
+        ? `${palette.blue.darker}60`
+        : `${palette.blue.xlight}60`,
       commonHeaderBackground: isDark
-        ? palette.yellow.darker + '90'
-        : palette.yellow.xlight + '90',
+        ? `${palette.yellow.darker}90`
+        : `${palette.yellow.xlight}90`,
       commonContentBackground: isDark
-        ? palette.yellow.darker + '60'
-        : palette.yellow.xlight + '60',
+        ? `${palette.yellow.darker}60`
+        : `${palette.yellow.xlight}60`,
     },
 
     // squiggles and their gutter/ruler marks
@@ -229,7 +229,7 @@ export const createColors = (palette: Palette, type: ThemeType) => {
       activeBorder: isDark ? palette.dark.light : palette.springbok.xlight,
       inactiveForeground: baseColors.inactiveForeground,
       inactiveBorder: baseColors.inactiveBackground,
-      debuggingBackground: '#8F100C90',
+      debuggingBackground: "#8F100C90",
     },
 
     statusBar: {
@@ -237,7 +237,7 @@ export const createColors = (palette: Palette, type: ThemeType) => {
       foreground: isDark ? palette.dim.xlight : palette.dim.darkest,
       border: transparent,
       noFolderBackground: isDark ? palette.dark.light : palette.white.light,
-      debuggingBackground: '#8F100C',
+      debuggingBackground: "#8F100C",
       debuggingForeground: palette.white.light,
     },
 
@@ -269,11 +269,11 @@ export const createColors = (palette: Palette, type: ThemeType) => {
     },
 
     scrollbar: {
-      shadow: isDark ? '#00000033' : '#55555533',
+      shadow: isDark ? "#00000033" : "#55555533",
       slider: {
-        background: palette.soil.light + '33',
-        hoverBackground: palette.springbok.light + '83',
-        activeBackground: palette.springbok.light + '63',
+        background: `${palette.soil.light}33`,
+        hoverBackground: `${palette.springbok.light}83`,
+        activeBackground: `${palette.springbok.light}63`,
       },
     },
 
@@ -323,7 +323,7 @@ export const createColors = (palette: Palette, type: ThemeType) => {
       default: isDark ? type1Color.xlight : type1Color.darkestBright,
       primitives: isDark ? type1Color.xlight : type1Color.darkestBright,
       property: isDark ? type1Color.light : type1Color.darkest,
-      inlayHint: (isDark ? type1Color.light : type1Color.darkestBright) + 'a0',
+      inlayHint: `${isDark ? type1Color.light : type1Color.darkestBright}a0`,
     },
     classes: {
       name: isDark ? palette.white.xlight : palette.black.darkest,
@@ -342,13 +342,13 @@ export const createColors = (palette: Palette, type: ThemeType) => {
       defaultLibrary: isDark ? language1Color.light : language1Color.darker,
     },
     imports: {
-      name: isDark ? '#aaaabb' : palette.black.dark,
-      alias: isDark ? '#ddddee' : palette.black.dark,
+      name: isDark ? "#aaaabb" : palette.black.dark,
+      alias: isDark ? "#ddddee" : palette.black.dark,
     },
     comments: {
       default: isDark ? palette.dim.dark : palette.dim.light,
-      doc: '#6A8759',
-      jsdocParameterName: '#629755',
+      doc: "#6A8759",
+      jsdocParameterName: "#629755",
     },
     values: {
       number: isDark ? palette.yellow.bright : palette.red.darkerBright,
@@ -359,13 +359,13 @@ export const createColors = (palette: Palette, type: ThemeType) => {
       stringInterpolation: isDark
         ? palette.springbok.bright
         : palette.springbok.darkerBright,
-      regexp: isDark ? '#C365CA' : palette.yellow.darkest,
-      regexpEscape: isDark ? '#e5bde8' : palette.red.dark,
-      regexpGroup: isDark ? '#f0daf2' : palette.yellow.darkestBright,
+      regexp: isDark ? "#C365CA" : palette.yellow.darkest,
+      regexpEscape: isDark ? "#e5bde8" : palette.red.dark,
+      regexpGroup: isDark ? "#f0daf2" : palette.yellow.darkestBright,
     },
     // syntax inside a template expression or a JSX attribute embed
-    embeddedExpression: isDark ? '#eeeeff' : '#111100',
-    colorLiteral: isDark ? '#ffffff' : '#000000',
+    embeddedExpression: isDark ? "#eeeeff" : "#111100",
+    colorLiteral: isDark ? "#ffffff" : "#000000",
     propertyName: isDark ? palette.orange.dark : palette.orange.darkestBright,
     attributeName: isDark ? palette.yellow.light : palette.red.darker,
     tag: isDark ? palette.yellow.dark : palette.red.darkestBright,
