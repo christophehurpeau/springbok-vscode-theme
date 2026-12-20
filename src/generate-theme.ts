@@ -1,12 +1,12 @@
-import fs from 'node:fs';
-import { createColors } from './theme/colors.ts';
-import type { ThemeType } from './theme/palette.ts';
-import { createPalette } from './theme/palette.ts';
+import fs from "node:fs";
+import { createColors } from "./theme/colors.ts";
+import type { ThemeType } from "./theme/palette.ts";
+import { createPalette } from "./theme/palette.ts";
 import {
   createSemanticTokenColors,
   createTokenColors,
-} from './theme/token-colors.ts';
-import { createWorkbenchColors } from './theme/workbench.ts';
+} from "./theme/token-colors.ts";
+import { createWorkbenchColors } from "./theme/workbench.ts";
 
 interface WriteThemeOptions {
   file: string;
@@ -14,7 +14,7 @@ interface WriteThemeOptions {
   type: ThemeType;
 }
 
-const createTheme = ({ name, type }: Omit<WriteThemeOptions, 'file'>) => {
+const createTheme = ({ name, type }: Omit<WriteThemeOptions, "file">) => {
   const palette = createPalette(type);
   const colors = createColors(palette, type);
 
@@ -36,20 +36,20 @@ const writeTheme = ({ file, name, type }: WriteThemeOptions) => {
 };
 
 writeTheme({
-  file: 'Springbok-dark-theme.json',
-  name: 'Dark Springbok',
-  type: 'dark',
+  file: "Springbok-dark-theme.json",
+  name: "Dark Springbok",
+  type: "dark",
 });
 
 // same as the dark theme, under the name the extension shipped with
 writeTheme({
-  file: 'Springbok-legacy-theme.json',
-  name: 'Springbok Theme',
-  type: 'dark',
+  file: "Springbok-legacy-theme.json",
+  name: "Springbok Theme",
+  type: "dark",
 });
 
 writeTheme({
-  file: 'Springbok-light-theme.json',
-  name: 'Light Springbok',
-  type: 'light',
+  file: "Springbok-light-theme.json",
+  name: "Light Springbok",
+  type: "light",
 });

@@ -1,0 +1,6 @@
+// oxlint and editors look for the tsconfig.json closest to a file: without
+// this one, the scripts are checked outside of the tools project
+{
+  "extends": "../tsconfig.tools.json",
+  "include": ["**/*.ts"]
+}
