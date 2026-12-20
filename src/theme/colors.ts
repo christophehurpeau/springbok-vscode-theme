@@ -96,11 +96,11 @@ export const createColors = (palette: Palette, type: ThemeType) => {
       titleBackground: transparent,
       titleForeground: isDark ? palette.dark.light : palette.dim.dark,
       // modern UI only: the active connected tab takes the side bar
-      // background, so lifting the side bar above the tab strip
-      // (`tabs.connectedBackground`) is what makes the active tab show. Light
-      // stays short of the editor white so the side bar reads as its own
-      // surface.
-      modernBackground: isDark ? "#1f1f1f" : palette.soil.xxxlight,
+      // background, so setting the side bar apart from the tab strip
+      // (`tabs.connectedBackground`), towards the editor, is what makes the
+      // active tab show. It stops short of the editor background so the side
+      // bar reads as its own surface.
+      modernBackground: isDark ? "#101010" : palette.soil.xxxlight,
     },
 
     editor: {
@@ -202,7 +202,7 @@ export const createColors = (palette: Palette, type: ThemeType) => {
       // headers: the active tab takes the surface below it (`editor`,
       // `sideBar` or `panel` background) and the strip this color, so it must
       // differ from all three surfaces
-      connectedBackground: isDark ? palette.dark.darkest : palette.soil.xxlight,
+      connectedBackground: isDark ? "#232323" : palette.soil.xxlight,
       inactiveBackground: isDark ? palette.dim.darkest : palette.white.xlight,
       activeBackground: isDark ? palette.springbok.darkest : palette.soil.light,
     },
