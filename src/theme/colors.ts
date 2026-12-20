@@ -95,6 +95,12 @@ export const createColors = (palette: Palette, type: ThemeType) => {
       // modern UI (`modernSideBar.background`)
       titleBackground: transparent,
       titleForeground: isDark ? palette.dark.light : palette.dim.dark,
+      // modern UI only: the active connected tab takes the side bar
+      // background, so lifting the side bar above the tab strip
+      // (`tabs.connectedBackground`) is what makes the active tab show. Light
+      // stays short of the editor white so the side bar reads as its own
+      // surface.
+      modernBackground: isDark ? "#1f1f1f" : palette.soil.xxxlight,
     },
 
     editor: {

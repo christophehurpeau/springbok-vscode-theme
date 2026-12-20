@@ -117,6 +117,7 @@
     "surface.background": "#181818",
     "surface.border": "#00000000",
     "modernUI.shellBackground": "#2f2f2f",
+    "modernSideBar.background": "#1f1f1f",
     "agentsPanel.border": "#00000000",
     "agents.background": "#181818",
     "keybindingLabel.background": "#332c28",

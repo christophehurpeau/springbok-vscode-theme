@@ -189,12 +189,7 @@ export const createWorkbenchColors = ({
     "surface.background": colors.surface.background,
     "surface.border": colors.surface.border,
     "modernUI.shellBackground": colors.frame.background,
-    // Light only: the active connected tab takes the side bar background, so
-    // lifting the side bar above the strip is what makes the active tab show.
-    // Kept short of the editor white so the side bar still reads as its own
-    // surface.
-    // Classic UI keeps `sideBar.background`.
-    ...(isDark ? {} : { "modernSideBar.background": palette.soil.xxxlight }),
+    "modernSideBar.background": colors.sideBar.modernBackground,
     "agentsPanel.border": colors.surface.border,
     "agents.background": colors.surface.background,
 
