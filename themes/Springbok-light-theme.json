@@ -15,9 +15,9 @@
     "quickInput.background": "#fefefe",
     "quickInput.foreground": "#2f2f2f",
     "pickerGroup.foreground": "#B55A26",
-    "textLink.foreground": "#D37947",
-    "textLink.activeForeground": "#B55A26",
-    "editorLink.activeForeground": "#D37947",
+    "textLink.foreground": "#B55A26",
+    "textLink.activeForeground": "#D37947",
+    "editorLink.activeForeground": "#B55A26",
     "textPreformat.foreground": "#552407",
     "textPreformat.background": "#F6E7DE",
     "textCodeBlock.background": "#F6E7DE",
@@ -270,7 +270,7 @@
     {
       "scope": "string",
       "settings": {
-        "foreground": "#C57702"
+        "foreground": "#A76502"
       }
     },
     {
@@ -341,7 +341,7 @@
         "comment.block"
       ],
       "settings": {
-        "foreground": "#9f9f9f"
+        "foreground": "#707070"
       }
     },
     {
@@ -350,7 +350,7 @@
         "comment.block.documentation"
       ],
       "settings": {
-        "foreground": "#6A8759"
+        "foreground": "#5B7C4B"
       }
     },
     {
@@ -360,7 +360,7 @@
         "punctuation.definition.block.tag.jsdoc"
       ],
       "settings": {
-        "foreground": "#6A8759",
+        "foreground": "#5B7C4B",
         "fontStyle": "bold underline"
       }
     },
@@ -368,7 +368,7 @@
       "name": "JsDoc Parameter name",
       "scope": "variable.other.jsdoc",
       "settings": {
-        "foreground": "#629755",
+        "foreground": "#0C8310",
         "fontStyle": "italic"
       }
     },
@@ -428,7 +428,7 @@
         "entity.name.function.preprocessor"
       ],
       "settings": {
-        "foreground": "#E189D5",
+        "foreground": "#B611A0",
         "fontStyle": "bold"
       }
     },
@@ -579,7 +579,7 @@
         "variable.other.env"
       ],
       "settings": {
-        "foreground": "#B67411"
+        "foreground": "#794901"
       }
     },
     {
@@ -587,7 +587,7 @@
         "source.env"
       ],
       "settings": {
-        "foreground": "#C57702"
+        "foreground": "#A76502"
       }
     },
     {
@@ -628,7 +628,7 @@
         "markup.underline.link"
       ],
       "settings": {
-        "foreground": "#D37947"
+        "foreground": "#B55A26"
       }
     },
     {

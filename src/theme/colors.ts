@@ -13,6 +13,10 @@ export const createColors = (palette: Palette, type: ThemeType) => {
 
   const transparent = "#00000000";
 
+  // light: no orange rung between darkerBright (3.5:1 on the editor) and
+  // darkestBright (brown), so the lightest same-hue value reaching 4.5:1
+  const stringForeground = isDark ? palette.orange.bright : "#A76502";
+
   // surface behind inline `code` and fenced blocks in workbench markdown
   const preformatBackground = isDark
     ? palette.dark.darker
@@ -289,9 +293,9 @@ export const createColors = (palette: Palette, type: ThemeType) => {
     /* -- Workbench markdown -- */
 
     links: {
-      default: isDark ? palette.springbok.dark : palette.springbok.light,
-      active: isDark ? palette.springbok.light : palette.springbok.dark,
-      editorActive: isDark ? palette.springbok.dark : palette.springbok.light,
+      default: isDark ? palette.springbok.light : palette.springbok.dark,
+      active: isDark ? palette.springbok.dark : palette.springbok.light,
+      editorActive: isDark ? palette.springbok.light : palette.springbok.dark,
     },
     // inline `code` in settings descriptions, chat and walkthroughs - kept off
     // the link colors to stay distinguishable from them
@@ -335,7 +339,7 @@ export const createColors = (palette: Palette, type: ThemeType) => {
       name: isDark ? palette.purple.xlight : palette.purple.dark,
       call: isDark ? palette.purple.xlight : palette.purple.dark,
       defaultLibrary: isDark ? language1Color.light : language1Color.dark,
-      preprocessor: language2Color.light,
+      preprocessor: isDark ? language2Color.light : language2Color.darker,
     },
     variables: {
       language: isDark ? palette.springbok.light : palette.springbok.dark,
@@ -346,13 +350,13 @@ export const createColors = (palette: Palette, type: ThemeType) => {
       alias: isDark ? "#ddddee" : palette.black.dark,
     },
     comments: {
-      default: isDark ? palette.dim.dark : palette.dim.light,
-      doc: "#6A8759",
-      jsdocParameterName: "#629755",
+      default: palette.dim.dark,
+      doc: isDark ? "#6A8759" : "#5B7C4B",
+      jsdocParameterName: isDark ? "#629755" : palette.green.darker,
     },
     values: {
       number: isDark ? palette.yellow.bright : palette.red.darkerBright,
-      string: isDark ? palette.orange.bright : palette.orange.darkerBright,
+      string: stringForeground,
       escape: isDark
         ? palette.springbok.bright
         : palette.springbok.darkerBright,
@@ -371,7 +375,7 @@ export const createColors = (palette: Palette, type: ThemeType) => {
     tag: isDark ? palette.yellow.dark : palette.red.darkestBright,
     markdown: {
       heading: isDark ? palette.springbok.light : palette.springbok.dark,
-      quote: isDark ? palette.magenta.dark : palette.magenta.darkestBright,
+      quote: isDark ? palette.magenta.light : palette.magenta.darkestBright,
       listPunctuation: isDark
         ? palette.orange.dark
         : palette.orange.darkestBright,
@@ -380,8 +384,8 @@ export const createColors = (palette: Palette, type: ThemeType) => {
       property: isDark ? palette.yellow.dark : palette.red.darkestBright,
     },
     dotenv: {
-      property: isDark ? palette.orange.dark : palette.orange.darker,
-      value: isDark ? palette.orange.bright : palette.orange.darkerBright,
+      property: isDark ? palette.orange.dark : palette.orange.darkestBright,
+      value: stringForeground,
     },
   };
 };

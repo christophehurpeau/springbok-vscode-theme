@@ -15,9 +15,9 @@
     "quickInput.background": "#181818",
     "quickInput.foreground": "#e0e0e0",
     "pickerGroup.foreground": "#B55A26",
-    "textLink.foreground": "#B55A26",
-    "textLink.activeForeground": "#D37947",
-    "editorLink.activeForeground": "#B55A26",
+    "textLink.foreground": "#D37947",
+    "textLink.activeForeground": "#B55A26",
+    "editorLink.activeForeground": "#D37947",
     "textPreformat.foreground": "#D37947",
     "textPreformat.background": "#2f2f2f",
     "textCodeBlock.background": "#2f2f2f",
@@ -628,7 +628,7 @@
         "markup.underline.link"
       ],
       "settings": {
-        "foreground": "#B55A26"
+        "foreground": "#D37947"
       }
     },
     {
@@ -636,7 +636,7 @@
         "markup.quote"
       ],
       "settings": {
-        "foreground": "#B526A2"
+        "foreground": "#D34AC1"
       }
     },
     {
