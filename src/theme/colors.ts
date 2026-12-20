@@ -91,6 +91,9 @@ export const createColors = (palette: Palette, type: ThemeType) => {
     },
 
     sideBar: {
+      // shows the side bar behind it, which differs between classic and
+      // modern UI (`modernSideBar.background`)
+      titleBackground: transparent,
       titleForeground: isDark ? palette.dark.light : palette.dim.dark,
     },
 
@@ -189,8 +192,10 @@ export const createColors = (palette: Palette, type: ThemeType) => {
       // classic UI only - modern UI forces `.title.tabs` transparent and the
       // strip shows `editor.background` instead
       background: isDark ? palette.dark.darkest : palette.white.xlight,
-      // modern UI connected tabs: the active tab takes `editor.background` and
-      // the inactive ones this strip color, so it must differ from the editor
+      // modern UI connected tabs, in the editor and in the side bar and panel
+      // headers: the active tab takes the surface below it (`editor`,
+      // `sideBar` or `panel` background) and the strip this color, so it must
+      // differ from all three surfaces
       connectedBackground: isDark ? palette.dark.darkest : palette.soil.xxlight,
       inactiveBackground: isDark ? palette.dim.darkest : palette.white.xlight,
       activeBackground: isDark ? palette.springbok.darkest : palette.soil.light,

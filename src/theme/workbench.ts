@@ -164,7 +164,7 @@ export const createWorkbenchColors = ({
     "sideBar.background": colors.surface.background,
     "sideBar.foreground": colors.foreground,
     "sideBar.border": colors.surface.border,
-    "sideBarTitle.background": colors.surface.background,
+    "sideBarTitle.background": colors.sideBar.titleBackground,
     "sideBarTitle.foreground": colors.sideBar.titleForeground,
     "sideBarSectionHeader.background": colors.surface.background,
     "sideBarSectionHeader.foreground": colors.surface.foreground,
@@ -178,17 +178,23 @@ export const createWorkbenchColors = ({
     "panelSection.border": colors.surface.border,
 
     // -- `workbench.experimental.modernUI` --
-    // The activity bar item colors inherit from `list.inactiveSelectionBackground`
-    // / `list.hoverBackground`. The tabs cannot: in light those are too close
-    // to the strip for the active tab to show. `modernEditorTab.*` inherits
-    // from `modernTab.*`.
+    // `modernEditorTab.*` inherits from `modernTab.*`.
+    // `modernTab.activeBackground` / `modernEditorTab.activeBackground` stay
+    // undefined: defining either makes VS Code paint the connected editor tab
+    // with it instead of the editor background. Pill tabs then fall back to
+    // `list.inactiveSelectionBackground`, a step above `hoverBackground`.
     // `surface.background` is applied with `!important`, so it wins over
     // `editorGroupHeader.tabsBackground` for the cards' tab strips.
-    "modernTab.activeBackground": colors.tabs.activeBackground,
     "modernTab.hoverBackground": colors.hoverBackground,
     "surface.background": colors.surface.background,
     "surface.border": colors.surface.border,
     "modernUI.shellBackground": colors.frame.background,
+    // Light only: the active connected tab takes the side bar background, so
+    // lifting the side bar above the strip is what makes the active tab show.
+    // Kept short of the editor white so the side bar still reads as its own
+    // surface.
+    // Classic UI keeps `sideBar.background`.
+    ...(isDark ? {} : { "modernSideBar.background": palette.soil.xxxlight }),
     "agentsPanel.border": colors.surface.border,
     "agents.background": colors.surface.background,
 
