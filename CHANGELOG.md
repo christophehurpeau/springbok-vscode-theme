@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.14.2](https://github.com/christophehurpeau/springbok-vscode-theme/compare/v0.14.1...v0.14.2) (2026-12-20)
+
+### Bug Fixes
+
+* update ovsx to 1.4.0 ([#22](https://github.com/christophehurpeau/springbok-vscode-theme/issues/22))
+* update vulnerable transitive dependencies ([#20](https://github.com/christophehurpeau/springbok-vscode-theme/issues/20))
+
 ## [0.14.1](https://github.com/christophehurpeau/springbok-vscode-theme/compare/v0.14.0...v0.14.1) (2026-10-11)
 
 ### Bug Fixes
