@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.14.4](https://github.com/christophehurpeau/springbok-vscode-theme/compare/v0.14.3...v0.14.4) (2026-12-20)
+
+### Bug Fixes
+
+* darken dark side bar below a lighter tab strip in modern ui
+* lift dark side bar above the tab strip in modern ui
+
 ## [0.14.3](https://github.com/christophehurpeau/springbok-vscode-theme/compare/v0.14.2...v0.14.3) (2026-12-20)
 
 ### Bug Fixes
