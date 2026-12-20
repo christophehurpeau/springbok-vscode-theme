@@ -12,8 +12,8 @@ importers:
         specifier: 68.9.0
         version: 68.9.0(@typescript/typescript6@6.0.2)(eslint@10.16.0)(typescript@7.0.2)
       '@pob/root':
-        specifier: 29.2.0
-        version: 29.2.0
+        specifier: 29.4.0
+        version: 29.4.0
       '@types/color-convert':
         specifier: 2.0.4
         version: 2.0.4
@@ -816,13 +816,13 @@ packages:
       typescript:
         optional: true
 
-  '@pob/root@29.2.0':
-    resolution: {integrity: sha512-/T7TYmF19MfjEca4TxZugMnuDJzt2TB0yoJUJaaFzINZW74h8Sy/P6m3WyL3uZThIM5BjgBwEqmoAtipYlru7Q==}
+  '@pob/root@29.4.0':
+    resolution: {integrity: sha512-Rta8eVbyAsLmrWKX7JD4B5G7coPi8SlB449VhfJ3KGsfEts2qsJpXtxoJluvsNcwLAeySQlao16Qx7YNwfRxeg==}
     engines: {node: ^22.23.4 || ^24.22.1 || >=26.13.0}
     hasBin: true
 
-  '@pob/version@9.2.0':
-    resolution: {integrity: sha512-2fwY2/h0BY6d89hAjWJVQTPLk69fG5vnJTlCRAQu9oGg/IT3m2CTWBkoyJGiVPNUm0u2CPcsfz5+lXaEDV1VPw==}
+  '@pob/version@9.3.1':
+    resolution: {integrity: sha512-/qTpX1tT6EBFFIRhZW/+q0awp/N+g1l64GZ+tB1TMGozFJwkguTkwJ3mP8yqWq5n/7/zuKxCV/tNWdnU9K0+0Q==}
     engines: {node: ^24.22.1 || >=26.13.0}
     hasBin: true
 
@@ -2078,8 +2078,8 @@ packages:
     resolution: {integrity: sha512-Nc3IT5yHzflTfbjgqWcCPpo7DaKy4FnpB0l/zCAW0Tc7jxAiuqSxHasntB3D7887LSrA93kDJ9IXovxJYxyLCA==}
     engines: {node: '>=4'}
 
-  pob-dependencies@29.2.0:
-    resolution: {integrity: sha512-6VtsQgYpsvpforpg1HO88DFbp9okIKwdicJ8sGdpa8XHlfdqYbBmyqBfhKVJh89hTR2eempwkIeaPsqbnTfqnw==}
+  pob-dependencies@29.3.0:
+    resolution: {integrity: sha512-85UH5W+lglM1NdgWtvYLzD1/KTUXwd0Tvjgn3wWqPKFrMKIKB7IhAMBDJaLCAgkNsVX5XqYk+izoYLzzr6eU5Q==}
     engines: {node: ^22.23.4 || ^24.22.1 || >=26.13.0}
 
   powershell-utils@0.2.1:
@@ -2976,12 +2976,12 @@ snapshots:
     optionalDependencies:
       typescript: '@typescript/typescript6@6.0.2'
 
-  '@pob/root@29.2.0':
+  '@pob/root@29.4.0':
     dependencies:
       '@commitlint/format': 21.3.0
       '@commitlint/lint': 21.3.0
       '@commitlint/types': 21.3.0
-      '@pob/version': 9.2.0
+      '@pob/version': 9.3.1
       conventional-changelog-conventionalcommits: 10.4.1
       conventional-changelog-writer: 9.3.0
       conventional-commits-parser: 7.1.5
@@ -2991,7 +2991,7 @@ snapshots:
       oxlint: 1.97.0(oxlint-tsgolint@7.0.2009)
       oxlint-tsgolint: 7.0.2009
       picomatch: 4.0.7
-      pob-dependencies: 29.2.0
+      pob-dependencies: 29.3.0
       semver: 7.8.6
       unbash: 6.0.6
     transitivePeerDependencies:
@@ -2999,7 +2999,7 @@ snapshots:
       - svelte
       - vite-plus
 
-  '@pob/version@9.2.0':
+  '@pob/version@9.3.1':
     dependencies:
       commander: 15.1.0
       conventional-changelog-conventionalcommits: 10.4.1
@@ -4153,7 +4153,7 @@ snapshots:
 
   pluralize@8.0.0: {}
 
-  pob-dependencies@29.2.0: {}
+  pob-dependencies@29.3.0: {}
 
   powershell-utils@0.2.1: {}
 
