@@ -10,6 +10,7 @@
     "*.vsix",
     "/examples",
     "/themes/*.json",
+    "**/.claude/worktrees/",
     "CHANGELOG.md",
   ],
 }
