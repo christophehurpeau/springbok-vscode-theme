@@ -36,8 +36,8 @@
     "vscode:prepublish": "pnpm run build"
   },
   "devDependencies": {
-    "@pob/eslint-config": "68.10.0",
-    "@pob/root": "29.5.0",
+    "@pob/eslint-config": "68.11.0",
+    "@pob/root": "29.7.0",
     "@types/color-convert": "2.0.4",
     "@types/node": "24.19.4",
     "@types/react": "18.0.17",
@@ -48,7 +48,7 @@
     "eslint": "10.17.0",
     "ovsx": "1.5.0",
     "playwright": "1.65.2",
-    "tsrs": "7.1.0-rc.5",
+    "tsrs": "7.1.0",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
   "commitlint": {
