@@ -15,6 +15,7 @@
     "**/.next/",
     "**/.tamagui/",
     "**/.expo/",
+    "**/.claude/worktrees/",
     "**/*.d.ts",
     "/build",
     "/dist",
