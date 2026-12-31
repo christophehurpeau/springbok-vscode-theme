@@ -24,11 +24,11 @@ importers:
         specifier: 24.19.4
         version: 24.19.4
       '@types/react':
-        specifier: 18.3.33
-        version: 18.3.33
+        specifier: 19.3.4
+        version: 19.3.4
       '@types/react-dom':
-        specifier: 18.3.7
-        version: 18.3.7(@types/react@18.3.33)
+        specifier: 19.3.0
+        version: 19.3.0(@types/react@19.3.4)
       '@vscode/vsce':
         specifier: 4.1.1
         version: 4.1.1
@@ -936,16 +936,13 @@ packages:
   '@types/node@24.19.4':
     resolution: {integrity: sha512-s04odlR3ksJrLu7QLi+pddkWLD0RmSbcP9KuWn2/ozQKAp/YgwBC/6x9kJj8yAzZnGPfxePm7zm7nysVPCRagw==}
 
-  '@types/prop-types@15.7.15':
-    resolution: {integrity: sha512-F6bEyamV9jKGAFBEmlQnesRPGOQqS2+Uwi0Em15xenOxHaf2hv6L8YCVn3rPdPJOiJfPiCnLIRyvwVaqMY3MIw==}
-
-  '@types/react-dom@18.3.7':
-    resolution: {integrity: sha512-MEe3UeoENYVFXzoXEWsvcpg6ZvlrFNlOQ7EOsvhI3CfAXwzPfO8Qwuxd40nepsYKqyyVQnTdEfv68q91yLcKrQ==}
+  '@types/react-dom@19.3.0':
+    resolution: {integrity: sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q==}
     peerDependencies:
-      '@types/react': ^18.0.0
+      '@types/react': ^19.3.0
 
-  '@types/react@18.3.33':
-    resolution: {integrity: sha512-+Ytb0uX6HEePdv//VP1wwFa2HmJQRJ3avEI6afVUcnpgBDPw25+7nFJMov3sVDqBigSPz+RaPRNrAqYKeAFXDw==}
+  '@types/react@19.3.4':
+    resolution: {integrity: sha512-T+yZThgNTZ3fbdj82vUZZMO8JtHd6YiHXHhd65LkIyi8wrWmc3rMXgQsFM0M7AqNqkr+A0Yvvg9+Do6MlK5GbA==}
 
   '@typescript-eslint/parser@8.77.0':
     resolution: {integrity: sha512-9M/kEOFLgqgTYZTymcJHmv/lt7+sF5dcvgr31AJkuM3aEPVpEzm7QFa+FnzbdhEAk6ZFWbMCClMwWKVUKTuKjQ==}
@@ -2975,15 +2972,12 @@ snapshots:
     dependencies:
       undici-types: 7.24.6
 
-  '@types/prop-types@15.7.15': {}
-
-  '@types/react-dom@18.3.7(@types/react@18.3.33)':
+  '@types/react-dom@19.3.0(@types/react@19.3.4)':
     dependencies:
-      '@types/react': 18.3.33
+      '@types/react': 19.3.4
 
-  '@types/react@18.3.33':
+  '@types/react@19.3.4':
     dependencies:
-      '@types/prop-types': 15.7.15
       csstype: 3.2.4
 
   '@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)':
