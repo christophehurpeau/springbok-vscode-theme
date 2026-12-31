@@ -37,9 +37,9 @@
     "vscode:prepublish": "pnpm run build"
   },
   "devDependencies": {
-    "@pob/eslint-config": "69.2.0",
-    "@pob/root": "31.3.0",
-    "@reviewtools/cli": "0.3.0",
+    "@pob/eslint-config": "69.3.0",
+    "@pob/root": "31.4.0",
+    "@reviewtools/cli": "0.4.0",
     "@types/color-convert": "3.0.1",
     "@types/node": "24.19.4",
     "@types/react": "19.3.4",
